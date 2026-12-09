@@ -1,0 +1,11 @@
+pandas
+numpy
+duckdb
+openpyxl
+matplotlib
+seaborn
+plotly
+streamlit
+kaggle
+jupyter
+ipykernel
