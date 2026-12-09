@@ -13,16 +13,11 @@
 
 | # | Question | Short answer |
 |---|---|---|
-| 1 | Where are the restaurants?
-| Overwhelmingly India, and within it Delhi NCR |
-| 2 | Are the most popular cuisines also the best rated? 
-| No. Popularity and quality are different things |
-| 3 | Does paying more get you a better restaurant? 
-| Only if you look at the price *tier*, not the raw price |
-| 4 | Do table booking and online delivery matter? 
-| Table booking goes with higher ratings, delivery does not |
-| 5 | Where is the best value? 
-| Cheap street food and sweet shops in Delhi and Amritsar |
+| 1 | Where are the restaurants?| Overwhelmingly India, and within it Delhi NCR |
+| 2 | Are the most popular cuisines also the best rated? | No. Popularity and quality are different things |
+| 3 | Does paying more get you a better restaurant? | Only if you look at the price *tier*, not the raw price |
+| 4 | Do table booking and online delivery matter? | Table booking goes with higher ratings, delivery does not |
+| 5 | Where is the best value? | Cheap street food and sweet shops in Delhi and Amritsar |
 
 ---
 
